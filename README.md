@@ -30,14 +30,45 @@ pip install tensorflow numpy opencv-python matplotlib Pillow
 2. Run all cells to generate augmented samples
 3. Individual images and comparison plot will be saved automatically
 
+## Examples
+
+### Comparison View
+
+![Weather Augmentation Comparison](images/weather_augmentation_comparison.png)
+
+### Individual Effects
+
+#### Original Image
+![Original Image](images/original.jpg)
+
+#### Base Image
+![Base Image](images/base_image.jpg)
+
+#### Overcast Effect
+![Overcast Effect](images/overcast.jpg)
+
+#### Light Fog Effect
+![Light Fog Effect](images/light_fog.jpg)
+
+#### Intense Fog Effect
+![Intense Fog Effect](images/intense_fog.jpg)
+
+#### Heavy Rain Effect
+![Heavy Rain Effect](images/heavy_rain.jpg)
+
+#### Snow Effect
+![Snow Effect](images/snow.jpg)
+
 ## Output
 
+All generated images are saved in the `images/` folder:
 - `original.jpg` - Base input image
+- `base_image.jpg` - Base image used for augmentation
 - `overcast.jpg` - Overcast effect
 - `light_fog.jpg` - Light fog effect
+- `intense_fog.jpg` - Intense fog effect
 - `heavy_rain.jpg` - Heavy rain effect
 - `snow.jpg` - Snow effect
-- `intense_fog.jpg` - Intense fog effect
 - `weather_augmentation_comparison.png` - Side-by-side comparison
 
 ## API
